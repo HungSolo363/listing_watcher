@@ -1,7 +1,7 @@
 {
  "etags": {
-  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"fb8fd617920515c4cefad8657788bafcd62c8c2b8a56f5eede84e9481eafbe2c\"",
-  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"ea2b82bfb712f71f9dc953650900e7ce5af80a870d66c66a81247ab4cd30cfad\""
+  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"247f84db2c70ff47a40d51d8a657f9a742fef9deb4a766375b48c7902bdd7d68\"",
+  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"eccd4804fde757ba01e4800c9fbb43e52b23d57f23133bbd08263cb14363e355\""
  },
  "repos": {
   "BitGo/BitGoJS": {
@@ -151,7 +151,9 @@
     "21738ba9bd91f15b4dcb5489d2dc2868490c01bd",
     "014eff11bbd0207b9a411bc70ff8f29277b68c4f",
     "9ebc2db55e86aa6eac6486b45c3245b7a2fe110b",
-    "90e8287a9dc8359252226317ac9e60286b902740"
+    "90e8287a9dc8359252226317ac9e60286b902740",
+    "1f1b532e349d9f82757ffff73649ef9d03555de4",
+    "6019f1a21d408720765719601c9d9d01bd02bdd4"
    ],
    "pr_heads": {
     "10000": "7affce90645d92713224c6d4a9ec8bec08a924c2",
@@ -228,6 +230,7 @@
     "10250": "21738ba9bd91f15b4dcb5489d2dc2868490c01bd",
     "10251": "0c9f2dfce0dd396c46518ea61a4453b14e829247",
     "10253": "1f1b532e349d9f82757ffff73649ef9d03555de4",
+    "10254": "a1ae48f51b8dc66d997acb03b510103a31519dbd",
     "9293": "8454f5786ad0aae94dbb407da1b0c88e2e56a8ee",
     "9463": "36a498df61b27be56501239ab01de0c27d2c534c",
     "9757": "c62ba33766338d6b896c836ffc39e228ef601228",
@@ -253,13 +256,49 @@
     "9997": "8351328b6333efb47274e0a4a64e4428e0a87b69"
    },
    "seen": {
+    "arbeth:argt": {
+     "first_seen": "2026-11-29T21:05:59+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10254"
+    },
+    "arbeth:bolt": {
+     "first_seen": "2026-11-29T21:05:59+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10254"
+    },
+    "arbeth:chlt": {
+     "first_seen": "2026-11-29T21:05:59+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10254"
+    },
+    "arbeth:colt": {
+     "first_seen": "2026-11-29T21:05:59+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10254"
+    },
+    "arbeth:mext": {
+     "first_seen": "2026-11-29T21:05:59+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10254"
+    },
     "arbeth:nvylds": {
      "first_seen": "2026-11-15T12:52:20+00:00",
      "url": "https://github.com/BitGo/BitGoJS/pull/10130"
     },
+    "arbeth:opsbtc": {
+     "first_seen": "2026-11-29T21:05:59+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10254"
+    },
+    "arbeth:pert": {
+     "first_seen": "2026-11-29T21:05:59+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10254"
+    },
+    "arbeth:susdai": {
+     "first_seen": "2026-11-29T21:05:59+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10254"
+    },
     "arbeth:usdplus": {
      "first_seen": "2026-11-15T12:52:20+00:00",
      "url": "https://github.com/BitGo/BitGoJS/pull/10130"
+    },
+    "arbeth:wtsix": {
+     "first_seen": "2026-11-29T21:05:59+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10254"
     },
     "avaxc:ktc": {
      "first_seen": "2026-11-15T12:52:20+00:00",
@@ -272,6 +311,14 @@
     "avaxc:link": {
      "first_seen": "2026-11-20T12:42:28+00:00",
      "url": "https://github.com/BitGo/BitGoJS/commit/6dc27e48e14377a90dd502ff3233ac23bffd1150"
+    },
+    "avaxc:mim": {
+     "first_seen": "2026-11-29T21:05:59+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10254"
+    },
+    "avaxc:mxnd": {
+     "first_seen": "2026-11-29T21:05:59+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10254"
     },
     "baseeth:axis": {
      "first_seen": "2026-11-15T12:52:20+00:00",
@@ -377,6 +424,10 @@
      "first_seen": "2026-11-15T12:52:20+00:00",
      "url": "https://github.com/BitGo/BitGoJS/pull/10130"
     },
+    "eth:bio": {
+     "first_seen": "2026-11-29T21:05:59+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10254"
+    },
     "eth:bron": {
      "first_seen": "2026-11-17T11:30:59+00:00",
      "url": "https://github.com/BitGo/BitGoJS/pull/10130"
@@ -473,6 +524,10 @@
      "first_seen": "2026-11-20T12:42:23+00:00",
      "url": "https://github.com/BitGo/BitGoJS/pull/10212"
     },
+    "eth:ehybond1": {
+     "first_seen": "2026-11-29T21:05:59+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10254"
+    },
     "eth:fausde": {
      "first_seen": "2026-11-17T11:30:59+00:00",
      "url": "https://github.com/BitGo/BitGoJS/pull/10130"
@@ -505,9 +560,17 @@
      "first_seen": "2026-11-17T11:30:59+00:00",
      "url": "https://github.com/BitGo/BitGoJS/pull/10130"
     },
+    "eth:lf": {
+     "first_seen": "2026-11-29T21:05:59+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10254"
+    },
     "eth:mstrt": {
      "first_seen": "2026-11-15T12:52:20+00:00",
      "url": "https://github.com/BitGo/BitGoJS/pull/10130"
+    },
+    "eth:mxnd": {
+     "first_seen": "2026-11-29T21:05:59+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10254"
     },
     "eth:nvhome": {
      "first_seen": "2026-11-15T12:52:20+00:00",
@@ -525,6 +588,10 @@
      "first_seen": "2026-11-17T11:30:59+00:00",
      "url": "https://github.com/BitGo/BitGoJS/pull/10130"
     },
+    "eth:prime": {
+     "first_seen": "2026-11-29T21:05:59+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10254"
+    },
     "eth:roxcusdc": {
      "first_seen": "2026-11-17T11:30:59+00:00",
      "url": "https://github.com/BitGo/BitGoJS/pull/10130"
@@ -536,6 +603,10 @@
     "eth:rsc": {
      "first_seen": "2026-11-17T11:30:59+00:00",
      "url": "https://github.com/BitGo/BitGoJS/pull/10130"
+    },
+    "eth:scx": {
+     "first_seen": "2026-11-29T21:05:59+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10254"
     },
     "eth:stampx": {
      "first_seen": "2026-11-15T12:52:20+00:00",
@@ -552,6 +623,10 @@
     "eth:strct": {
      "first_seen": "2026-11-15T12:52:20+00:00",
      "url": "https://github.com/BitGo/BitGoJS/pull/10130"
+    },
+    "eth:strusd": {
+     "first_seen": "2026-11-29T21:05:59+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10254"
     },
     "eth:stzartifact": {
      "first_seen": "2026-11-15T12:52:20+00:00",
@@ -652,6 +727,14 @@
     "eth:wallet": {
      "first_seen": "2026-11-17T11:30:59+00:00",
      "url": "https://github.com/BitGo/BitGoJS/pull/10130"
+    },
+    "eth:wbt": {
+     "first_seen": "2026-11-29T21:05:59+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10254"
+    },
+    "eth:zsmb": {
+     "first_seen": "2026-11-29T21:05:59+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10254"
     },
     "hoodeth:rlusd": {
      "first_seen": "2026-11-16T10:12:41+00:00",
@@ -785,6 +868,14 @@
      "first_seen": "2026-11-17T11:30:59+00:00",
      "url": "https://github.com/BitGo/BitGoJS/pull/10130"
     },
+    "opeth:mre7": {
+     "first_seen": "2026-11-29T21:05:59+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10254"
+    },
+    "opeth:wtsix": {
+     "first_seen": "2026-11-29T21:05:59+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10254"
+    },
     "polygon:spol": {
      "first_seen": "2026-11-15T12:52:20+00:00",
      "url": "https://github.com/BitGo/BitGoJS/pull/10130"
@@ -912,6 +1003,10 @@
     "tsui:hbtc": {
      "first_seen": "2026-11-24T17:26:45+00:00",
      "url": "https://github.com/BitGo/BitGoJS/commit/95ca1025d556579079915699df5e8ab53120b3ba"
+    },
+    "xrp:fiuaxrp": {
+     "first_seen": "2026-11-29T21:05:59+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10254"
     }
    }
   }
