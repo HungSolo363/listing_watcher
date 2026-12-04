@@ -1,7 +1,7 @@
 {
  "etags": {
-  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"5dbcba2503f1c1bb2b033161d1b806602aee9f5654d371a04659581352e039da\"",
-  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"ba0aedb941f213e0470b8b9376d767fb5c7d70f43e02548027dec334839af6ad\""
+  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"81f5c87db32a355a2a2e91b87b8bfe076e6629a0d0b8929b7be9cc3ff81f48cd\"",
+  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"b5ebc044f0d60fc082dd54f1a1de8cac7e804ecfd00934415561bb60279c2c05\""
  },
  "repos": {
   "BitGo/BitGoJS": {
@@ -215,7 +215,20 @@
     "4ccc9d9daa282e84e0b53d47aef316fa97d9c25d",
     "556ce175230956d8ce5854d351c3aeb823718b38",
     "7bf44630bb90b25fb2860d5b6b696960e2b6138e",
-    "8921bb75bdf6fa6c102278cd2d608556c3c27ce2"
+    "8921bb75bdf6fa6c102278cd2d608556c3c27ce2",
+    "044350fae0dec20204c17ef7a4d3e7f355a353d7",
+    "b1326110edc2828d9badcac1711550179717c426",
+    "ef55e70153c905fffeae6027e38a036b2e8abd48",
+    "92bd78ad05b5b5aae5b24b9ad95d19147cc17944",
+    "891466388a06a557c9673bad676834b0e1f34d9d",
+    "fae9677dd92f11169ca488369fd8731b6622e360",
+    "be8d5c5f57fb02859d5117be24e4abc01033bb0c",
+    "68eb4fe5ae9938d1aa5d3f432bae8b73343ae449",
+    "aa6ebd6707e5ef2fb442578f997fb757877d135b",
+    "b4443b8dcd22b0acab5f312e3bb6d1bd236a71b5",
+    "18490cc1130207e9e9bf700e8f67840cb5ab76e9",
+    "913897ab25d5ee93f2d0a5224dc9fa52467e5bae",
+    "5ba78d5619bd9bdd0038c064868c9456086d341c"
    ],
    "pr_heads": {
     "10000": "7affce90645d92713224c6d4a9ec8bec08a924c2",
@@ -331,6 +344,13 @@
     "10308": "0b18e1deb509bc5d22aedf05d4219d3b5b88144f",
     "10309": "e1fb664ca761d2e38e94a990eb2e2ab9279cd379",
     "10310": "3443c6d9839710e767eee01e9afc2bc00bcbddb9",
+    "10312": "e3e8c3e4ea5d817584b2350f25fbbc9d97349f9b",
+    "10314": "e58bf3f7243003f786c33f4edbd1acd101e3a477",
+    "10315": "bb06b8816cec6c7aad7decc2eb416f9782af9123",
+    "10316": "b949a4e842adae4c30ae6e4459c596d664a46d65",
+    "10317": "fb2ba1eee953c84b05fb283fb583d7345c4cdaf5",
+    "10318": "b1dce8362807c646a5e3829dc79d09c493952f7f",
+    "10319": "643c49eb833a2d56b2d4ecf61a582602c90ac370",
     "9293": "8454f5786ad0aae94dbb407da1b0c88e2e56a8ee",
     "9463": "36a498df61b27be56501239ab01de0c27d2c534c",
     "9757": "c62ba33766338d6b896c836ffc39e228ef601228",
