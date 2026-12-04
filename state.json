@@ -1,7 +1,7 @@
 {
  "etags": {
-  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"0d22bfff5ba1547cdf41b411f8df3f51bab760f47671ad96fb378e63e3d7c363\"",
-  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"a510216924b7e5fc5efadce5619942e1dc2150b55160d866989184b5e0c03550\""
+  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"5dbcba2503f1c1bb2b033161d1b806602aee9f5654d371a04659581352e039da\"",
+  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"ba0aedb941f213e0470b8b9376d767fb5c7d70f43e02548027dec334839af6ad\""
  },
  "repos": {
   "BitGo/BitGoJS": {
@@ -205,7 +205,17 @@
     "ce1ef07880fd40cacd7c61283946ee6507f97e6d",
     "e018ab38b916f6730d72a13aeb71780f0ac12464",
     "e087e91033241d7fd13947e483faabdbcc2406db",
-    "86038a9ccf6ae70ad1fcb35675269257856cbde3"
+    "86038a9ccf6ae70ad1fcb35675269257856cbde3",
+    "17d24c856d06d9f5c89c1834226ba0a6f8e15db8",
+    "04ef8482eff250303df1b9d79a8ce0d1e8fd7ca0",
+    "8eb66ac83e22b27467ab0d76c8d4be92b7a9e66c",
+    "b4066915a55e86264c745e0bd1644030836bbce9",
+    "285722236f710ad8ccdd5f1ebef3af6bd38434eb",
+    "611211345e54bace835cd6b1b7b9f4b05fd88f1b",
+    "4ccc9d9daa282e84e0b53d47aef316fa97d9c25d",
+    "556ce175230956d8ce5854d351c3aeb823718b38",
+    "7bf44630bb90b25fb2860d5b6b696960e2b6138e",
+    "8921bb75bdf6fa6c102278cd2d608556c3c27ce2"
    ],
    "pr_heads": {
     "10000": "7affce90645d92713224c6d4a9ec8bec08a924c2",
@@ -218,7 +228,7 @@
     "10100": "fc6965be053a3e8b227c5c2b334f85b2cae19315",
     "10103": "c37461fbbed998d95501752dc74633d2ec742137",
     "10107": "bea1840de018739a066c941012133758b9025231",
-    "10108": "a098c59c34145026bebe9ec4b78c2f1a1a23e2b2",
+    "10108": "d635f5dada97a4e81af78c353b8d06dde3c3601c",
     "10124": "f6054be32b3040731dca71cb54eada7f8abdf586",
     "10130": "59081e2d99fbd458ca82b27d59028b0d02215c5f",
     "10132": "3a099a9a05b73a7e38b517f51c54dbe663bbd735",
@@ -258,7 +268,7 @@
     "10215": "a09f92a1031d19590cefe39b0cf6683e3d295888",
     "10217": "70c2773d0a0b3717ff2fb101a9d83631dd0ea602",
     "10218": "a0ce14721e0129d203c4436f7eef91bfc6a2fd08",
-    "10219": "4f5d54923c3766ea917c530c139cbd54963122cb",
+    "10219": "92bd78ad05b5b5aae5b24b9ad95d19147cc17944",
     "10223": "d5f7e289e4743f5818fb5e2dbe322f945fae6147",
     "10224": "d89e8a54f7064928480e56be9b071d57684be1f7",
     "10225": "8afaa596b6f69ff6e0515c8fa0510268de7feacf",
@@ -288,9 +298,9 @@
     "10257": "d7c5f2c29cac1871b668f73dcad65ef6aef53883",
     "10258": "7662d66807caafb90b844a915c7d3309caa1f552",
     "10259": "8365c0109cfa3d01d9e06f4f7894f7e5f2d39e87",
-    "10261": "ca44e3a109f1d8736a0fa8a9897c2ee9b0851282",
+    "10261": "ef55e70153c905fffeae6027e38a036b2e8abd48",
     "10263": "1d8e7c68937c89e4402ab9bed78ef56ff7541b62",
-    "10264": "47688c32b959c2e5c5efd4b38667a54720d85f2a",
+    "10264": "e18871db0e6e3052f8589967839cb45222113d73",
     "10265": "4cac303639116aa760cc793bb8bd9a787314279c",
     "10266": "38cced1223ddaf770a2ee9bac0e01e67177ea8f9",
     "10267": "3320052b13d8a5f864821186fb0be9b2cbebba4b",
@@ -298,8 +308,8 @@
     "10269": "f097c77ab2535d6dafd2a27d41d6e6e34dc5f661",
     "10270": "26698a09290e6dfdb30aee4d51b547902e6231bc",
     "10271": "cf1f3db1eb68b2e07be0128a96317b53d385a1b1",
-    "10272": "62bc83f1b2d1ab1e6fbbff5dfb632018e7442c7e",
-    "10273": "9f83926160ca30a318234722caf1347d6aa9a9b7",
+    "10272": "b1326110edc2828d9badcac1711550179717c426",
+    "10273": "e055ca09cc4a722d021f7e61bf615f38163674d9",
     "10275": "56b7db32d32c7806f02db28fc9a8ea6b5027290c",
     "10278": "0b35de8feba228c58db68f2a4dd8d49df87d3891",
     "10279": "0c5bbce560d2a30d4b87891751db975807e9616c",
@@ -314,7 +324,7 @@
     "10292": "d0b47cc786ed55ac9128a8edc3a901f2462e8d6c",
     "10293": "b73b35968f3d27cb7491f6281b961d995ee576f9",
     "10301": "b129fd552c42fb1472b6372d5582414f3ac73906",
-    "10303": "5113b616ee8443d036ca05e57c222f79568b1255",
+    "10303": "9beb7708f7f6714685a1559f0c2d6f4343362a1c",
     "10304": "ba3893554831cf40ff5235ee04424c05cb9e8598",
     "10306": "2df60b4ea475338365b8490e7d9866598658f6a6",
     "10307": "12f0daaeb6a2d6aa7429abee50511dc010bca8ec",
@@ -1093,6 +1103,10 @@
     "hoodeth:spcx": {
      "first_seen": "2026-11-27T11:27:52+00:00",
      "url": "https://github.com/BitGo/BitGoJS/commit/d095159b2bd1a4ac339db197cdb0ce559d89ed9b"
+    },
+    "hteth:amstokentest": {
+     "first_seen": "2026-12-04T09:13:48+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10303"
     },
     "hteth:amswp3": {
      "first_seen": "2026-11-15T12:52:20+00:00",
