@@ -1,7 +1,7 @@
 {
  "etags": {
-  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"c8c98d8d32e06b92183c7383407a6203ed2ccf7b696475e52e5e40fe18eb34cc\"",
-  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"d0ee0aa7ffdc0dbd66866845c1da4a801644215aa9f200b3de557b970bee39b4\""
+  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"99915b37b1e94359eefaeadfb4e3925c6bc5f1498bb56247876ae506e2195acc\"",
+  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"6af40f759a27033655e7ba797b5191064665e8efad5bfba5ac2c1bc6d669f4cb\""
  },
  "repos": {
   "BitGo/BitGoJS": {
@@ -235,7 +235,13 @@
     "b5aef7db09b702981a46309d0af704a5c4d5c757",
     "90796fefe7a2d571a2c179b920b13c52cd78c2cc",
     "d4e437c45e7f42e44b16f84586aa3738253a2eff",
-    "c091794a2d6f1017e0d32f2ff8384c135162cadc"
+    "c091794a2d6f1017e0d32f2ff8384c135162cadc",
+    "4dbc8709c5ab091cdf1cb5b0943ad690c178506f",
+    "2719a74be5964909890f235f0cd350611fc192b0",
+    "b2545ef61c8e02d41821b0d2c4e4049e2cee3204",
+    "875d2573e1623a606ed2e1f8f91241b42b614d00",
+    "a46816812792a15730c933ded74f4d7ad0e426a0",
+    "8094bef09a544bcc904a394224813b4bed176bc7"
    ],
    "pr_heads": {
     "10000": "7affce90645d92713224c6d4a9ec8bec08a924c2",
@@ -344,9 +350,9 @@
     "10292": "d0b47cc786ed55ac9128a8edc3a901f2462e8d6c",
     "10293": "b73b35968f3d27cb7491f6281b961d995ee576f9",
     "10301": "b129fd552c42fb1472b6372d5582414f3ac73906",
-    "10303": "0d37fa9afa926def1e060fdbe2b82b3e718520cc",
-    "10304": "ba3893554831cf40ff5235ee04424c05cb9e8598",
-    "10306": "2df60b4ea475338365b8490e7d9866598658f6a6",
+    "10303": "61df66124d54ac4c054bc11431941f0e3ede9b4c",
+    "10304": "c306ab169bc9567ef98a5dc2b92836fcde9fd091",
+    "10306": "5079e3bed57741cd3ceee9e33e5fd77227554b86",
     "10307": "12f0daaeb6a2d6aa7429abee50511dc010bca8ec",
     "10308": "0b18e1deb509bc5d22aedf05d4219d3b5b88144f",
     "10309": "e1fb664ca761d2e38e94a990eb2e2ab9279cd379",
@@ -363,6 +369,7 @@
     "10323": "ce7435ad96701497bc3cd7575029b58f09372990",
     "10324": "587a75abb7b15d2147e247daa74d90e7e0b3a9ed",
     "10325": "04b96b0c87938e9c0c264ec7835140f958449508",
+    "10327": "3c83ac424dd5fc0d7e00c6930de4ea0dc01ec189",
     "9293": "8454f5786ad0aae94dbb407da1b0c88e2e56a8ee",
     "9463": "36a498df61b27be56501239ab01de0c27d2c534c",
     "9757": "c62ba33766338d6b896c836ffc39e228ef601228",
@@ -435,6 +442,10 @@
     "arbeth:wtsix": {
      "first_seen": "2026-11-29T21:05:59+00:00",
      "url": "https://github.com/BitGo/BitGoJS/pull/10254"
+    },
+    "arcusdc:xten": {
+     "first_seen": "2026-12-07T11:25:22+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10303"
     },
     "avaxc:ktc": {
      "first_seen": "2026-11-15T12:52:20+00:00",
@@ -1080,6 +1091,10 @@
      "first_seen": "2026-11-15T12:52:20+00:00",
      "url": "https://github.com/BitGo/BitGoJS/pull/10130"
     },
+    "eth:usdplus": {
+     "first_seen": "2026-12-07T11:25:22+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10303"
+    },
     "eth:vbill": {
      "first_seen": "2026-11-30T12:16:05+00:00",
      "url": "https://github.com/BitGo/BitGoJS/pull/10254"
@@ -1552,6 +1567,10 @@
      "first_seen": "2026-12-02T15:34:59+00:00",
      "url": "https://github.com/BitGo/BitGoJS/commit/915b907625b83f3e2322e81560ad81be986473f6"
     },
+    "sol:secz": {
+     "first_seen": "2026-12-07T11:25:22+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10303"
+    },
     "sol:sedg": {
      "first_seen": "2026-12-02T15:34:59+00:00",
      "url": "https://github.com/BitGo/BitGoJS/commit/915b907625b83f3e2322e81560ad81be986473f6"
@@ -1691,6 +1710,10 @@
     "thbar:fly": {
      "first_seen": "2026-11-16T10:12:41+00:00",
      "url": "https://github.com/BitGo/BitGoJS/commit/d676f7dd9da0a9c82931eec155d2edb0ae83f58f"
+    },
+    "tsol:001kcelldf": {
+     "first_seen": "2026-12-07T11:25:22+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10303"
     },
     "tsol:amssolwp1": {
      "first_seen": "2026-11-19T07:56:31+00:00",
