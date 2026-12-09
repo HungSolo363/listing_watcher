@@ -1,7 +1,7 @@
 {
  "etags": {
-  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"0b4aaa5805974d72ad387e4ad137caf08ae4ebc97a5d5eaa0051f84bf191a51d\"",
-  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"f04f80b08119edc121045b77e7f8d64365c6cba06e095546626aa0e718dc560b\""
+  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"91b5ff325a596e0f666872fc56f7b264aaecf26cbd33fb9b98048d72ae007126\"",
+  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"a127f86c3d427e707fbde561cf886c6604ee875e2c7496421a16508018f7816a\""
  },
  "repos": {
   "BitGo/BitGoJS": {
@@ -264,7 +264,27 @@
     "a6f58606da4ed2d663c8a668c661518266280aaa",
     "156f1e563ffc7078c7daaebfa5aa0484b7061d21",
     "b8902c0a076b1cb4727fb94c8f4f18021a7a6038",
-    "9c25859037fc0e00e4dd77661715c10da6ebeb8f"
+    "9c25859037fc0e00e4dd77661715c10da6ebeb8f",
+    "566836f1cc790ed04fe9021325c290f81644acd6",
+    "e3ad1e47542294b63f3d4c592471c9c208fb31e5",
+    "a3fd2fc93263043a993219933b177f72b230b39e",
+    "920b62eaa10a777cac8f17950372ec18442fac41",
+    "2845ff99ad9b812f54987db21bd8cddcaafb90e9",
+    "f1c1e01e2c9257576beb419d9a893655a2309b84",
+    "3f0dd5e448c65ab0c221bc7fcb5ffc1f7dda4e87",
+    "010717ca542baa2a55015c1bf0c74be4a05cff1c",
+    "e4d10fd5a6dca52b85b1028903fecf0dc2397da2",
+    "9098c36bc1383f7e161a83ffb12d790c2c34cf1d",
+    "4004c9874f3e9bab145ed727365758920ae80bee",
+    "aee2e66e8064f1a36d7bb81315db3c69f5543c52",
+    "e5aac3792b41895ef749fcecf6face71f500ecc6",
+    "0a77f22eba59826349d9f5977e971c09c64716fa",
+    "a041fee6793c377052dea19473823667149fad73",
+    "c20c802850096a01b25a6e9c0ec2e358960586c9",
+    "a05156620ebafc3cda8a95c8db176762c7a5a920",
+    "899adde408abde39a74d2ae00098e6d50c2a9c3c",
+    "d03282eaee12a71676b78485c3243285921ad8db",
+    "7ca946941f52c6cda5708be2301c99a34e7e83d1"
    ],
    "pr_heads": {
     "10000": "7affce90645d92713224c6d4a9ec8bec08a924c2",
@@ -384,20 +404,26 @@
     "10314": "e58bf3f7243003f786c33f4edbd1acd101e3a477",
     "10315": "bb06b8816cec6c7aad7decc2eb416f9782af9123",
     "10316": "b949a4e842adae4c30ae6e4459c596d664a46d65",
-    "10317": "492a8b9455ad59d3f3953c077c5a93f5e614ddb0",
-    "10318": "9b18f9d0117c9f04bda18d09d8ffe245e83ab1e4",
+    "10317": "17d1c0ac5181faa18aff24e18252afb9c8675914",
+    "10318": "9535bee070a87496532f14887c8f728c95363a87",
     "10319": "643c49eb833a2d56b2d4ecf61a582602c90ac370",
     "10321": "2308d6dbe3305fb81af935bcf26d3b730520744d",
-    "10322": "2c4e9cf25d37b54aa6c0565777d812b83d32cafe",
+    "10322": "83f27b759a5c8fef06a8ca24145600e9815518d7",
     "10323": "ce7435ad96701497bc3cd7575029b58f09372990",
     "10324": "587a75abb7b15d2147e247daa74d90e7e0b3a9ed",
     "10325": "04b96b0c87938e9c0c264ec7835140f958449508",
     "10327": "630258d62d81f31b251bf1732779c8107062a1d3",
     "10329": "efc847ab5b566844092ca3c277ff16a10673b1fd",
-    "10331": "269a16eb2f9da0527def206f2dec5affc40cc5a3",
+    "10331": "88cfc4d2fae2f39ca8137ef9c57c830f973254b8",
     "10332": "f12b0b70f8c64a1ff7a5a228536146055ad09dd1",
     "10334": "416f3a952ec0c5f81a211b3788377700896507e7",
     "10336": "94365f11c7ab0d3e65ca3a5fc94826ff237f520f",
+    "10337": "870ab2647a8c6007172ffdc1c22d02237d8f1dd8",
+    "10339": "eb5ce0bf7bce67122630d2f041b98b1a1839c9b2",
+    "10342": "2baa31b9a509f482a82e3a5d0981a72d560ca916",
+    "10344": "1a314ad9be51ba46f03e428bd9a0e389e8892fa2",
+    "10345": "4400fbe5413b94ef1da3ec989a92821a286034a2",
+    "10349": "1680b27953b2b800b1de18717ad47f33629e6b13",
     "9293": "8454f5786ad0aae94dbb407da1b0c88e2e56a8ee",
     "9463": "36a498df61b27be56501239ab01de0c27d2c534c",
     "9757": "c62ba33766338d6b896c836ffc39e228ef601228",
@@ -502,6 +528,10 @@
     "baseeth:axis": {
      "first_seen": "2026-11-15T12:52:20+00:00",
      "url": "https://github.com/BitGo/BitGoJS/pull/10130"
+    },
+    "baseeth:busdt": {
+     "first_seen": "2026-12-09T21:49:37+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/commit/e3ad1e47542294b63f3d4c592471c9c208fb31e5"
     },
     "baseeth:crdt": {
      "first_seen": "2026-11-23T10:45:26+00:00",
