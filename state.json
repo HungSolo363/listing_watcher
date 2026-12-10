@@ -1,7 +1,7 @@
 {
  "etags": {
-  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"91b5ff325a596e0f666872fc56f7b264aaecf26cbd33fb9b98048d72ae007126\"",
-  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"a127f86c3d427e707fbde561cf886c6604ee875e2c7496421a16508018f7816a\""
+  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"b1365430771cd1504c01ab10ed22fc8069654e7a6207b7275736724342d8dc8b\"",
+  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"5ce88607d25c63cbb74c132ffb14b277bc546b7e502216d2b8f79990103a768e\""
  },
  "repos": {
   "BitGo/BitGoJS": {
@@ -284,7 +284,15 @@
     "a05156620ebafc3cda8a95c8db176762c7a5a920",
     "899adde408abde39a74d2ae00098e6d50c2a9c3c",
     "d03282eaee12a71676b78485c3243285921ad8db",
-    "7ca946941f52c6cda5708be2301c99a34e7e83d1"
+    "7ca946941f52c6cda5708be2301c99a34e7e83d1",
+    "f15d05b69c9a593a35696aa779cc23c5596e386b",
+    "25dfd3ab066756f7020154f553d79d3415294180",
+    "180bae2c268a2b1999af0d80ba7bc08e2d834ae7",
+    "682941e59b24c6d67905bc0cd6b932fd3beaadb7",
+    "b1f49bf9e8f571c9b17ff992e127249c98313b5c",
+    "4a4ab295ef99c6b88c5fb70ecdd359adbb6661c7",
+    "e88d97adde8e8063da2289e835516280b5dff33a",
+    "f7f6eae355349031636352587118d1c1fff68153"
    ],
    "pr_heads": {
     "10000": "7affce90645d92713224c6d4a9ec8bec08a924c2",
@@ -423,7 +431,10 @@
     "10342": "2baa31b9a509f482a82e3a5d0981a72d560ca916",
     "10344": "1a314ad9be51ba46f03e428bd9a0e389e8892fa2",
     "10345": "4400fbe5413b94ef1da3ec989a92821a286034a2",
-    "10349": "1680b27953b2b800b1de18717ad47f33629e6b13",
+    "10349": "0079e8019a5a06438e2680eaafe4b0d1f40b86c3",
+    "10353": "e6e2d8c1944cf6c05b0f8f831d8df89b396fdf87",
+    "10356": "d26d8e6a6e93d073c8b7a52c672930b9439c073c",
+    "10357": "d4ce6bb91c4874ad8590e27961b4bf83ea37a6f6",
     "9293": "8454f5786ad0aae94dbb407da1b0c88e2e56a8ee",
     "9463": "36a498df61b27be56501239ab01de0c27d2c534c",
     "9757": "c62ba33766338d6b896c836ffc39e228ef601228",
@@ -1916,6 +1927,10 @@
     "xlm:crdt": {
      "first_seen": "2026-11-30T12:16:03+00:00",
      "url": "https://github.com/BitGo/BitGoJS/pull/10255"
+    },
+    "xrp:agb": {
+     "first_seen": "2026-12-10T09:59:28+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/commit/180bae2c268a2b1999af0d80ba7bc08e2d834ae7"
     },
     "xrp:aus": {
      "first_seen": "2026-11-30T12:16:03+00:00",
