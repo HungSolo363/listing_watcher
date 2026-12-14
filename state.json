@@ -1,7 +1,7 @@
 {
  "etags": {
-  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"7d5879b5e7b75f9bc51603f3719c533308f20ebfef07dafd8b61f9a26b5f3dcf\"",
-  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"579e4c96475921eaedd7eb6e586664dd86c15eff4ddc4588bf74e9bca1b3be27\""
+  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"0400678b22cc4588c04e2102a32d7a3c4d5465fd32feca084279ccd81f16e9f7\"",
+  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"4a29a83acf92538ec554dd73de262245790b23c6ecbc6a1fd49c033b52416839\""
  },
  "repos": {
   "BitGo/BitGoJS": {
@@ -318,7 +318,20 @@
     "7d61320ce1c19b7e5b78c3dd72e4e23fc2a2156f",
     "ad5b62162604fd4b4dcc980a349c4dbb8a22622c",
     "0fc9fc7372f935629457665e454973c688c5d5da",
-    "fc521849d52ad8f7be989b1031f1e5a917d1f133"
+    "fc521849d52ad8f7be989b1031f1e5a917d1f133",
+    "995b2097211150657560e66b30f73cddcc1e08b5",
+    "50d4104bc42c990ca4bb39e91a6be4269a725fed",
+    "83fd82f91add5815d8635e4b9beb384e193a924a",
+    "cfe7b0c16f8b44f3c52832ef1c79d749ce4d2f2e",
+    "754b7305e70e25e9236722a31305a962e64e99bd",
+    "df18c9ceba5e3631f99acc6cb31cf245522a0108",
+    "f21f82650db7810e15715c02ad5f87627ccb8d18",
+    "859f5ca488d3d51c00df06552706e85cf4213afd",
+    "fac166e7ad666b4411e6a6219038d0f83af456e9",
+    "05fce29543f1dee27ef28c1b9cac709c9c7127ce",
+    "00ba90cfc72cc441123b55574a8dd838ba4123bb",
+    "05bac15afe5e407b996a95a5ca263e5f7d8bd735",
+    "6c10089680d5582b7ac783d9de419f9ec26ea5c8"
    ],
    "pr_heads": {
     "10000": "7affce90645d92713224c6d4a9ec8bec08a924c2",
@@ -466,8 +479,12 @@
     "10365": "ad5b62162604fd4b4dcc980a349c4dbb8a22622c",
     "10366": "995b2097211150657560e66b30f73cddcc1e08b5",
     "10367": "5456fabad4c1922806f5423d03c911ca703856ea",
-    "10368": "2b5b3ef367404483405af5fa9ee4caf6ef457b9b",
+    "10368": "5c9f89703b4e7fd00a75f5babdca57710390de70",
     "10369": "50d4104bc42c990ca4bb39e91a6be4269a725fed",
+    "10370": "5c0847a6a577b183602865f0ec636c20a700b370",
+    "10371": "77a8daeecbdf7726c5201b560e6525ee5b7ceb6e",
+    "10375": "fdfbda26a45edf0dd2c8de9e2e6fe58bae53f5a6",
+    "10376": "ab0af40a7960a54d532ae1c6b90480d2b134cf08",
     "9293": "8454f5786ad0aae94dbb407da1b0c88e2e56a8ee",
     "9463": "36a498df61b27be56501239ab01de0c27d2c534c",
     "9757": "c62ba33766338d6b896c836ffc39e228ef601228",
