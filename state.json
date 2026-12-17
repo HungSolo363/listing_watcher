@@ -1,7 +1,7 @@
 {
  "etags": {
-  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"a9d85a86a9705e569b9776de0e91c43f3422f73ffaef64bff286922e4c38f82e\"",
-  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"54312930d7d50d772d53f60c3aea58826b9f69977e8443e736eb2e6548a70c2c\""
+  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"69aca5d457ca7034f8da655bd9dd66f6f7219d9106e9c9a66bce1564dd8fcd6b\"",
+  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"6ac56deba1678e21515e1d4fa4d1784df35e8e20360fb7050fa4137433e5cd00\""
  },
  "repos": {
   "BitGo/BitGoJS": {
@@ -363,7 +363,9 @@
     "5bcd3c0e31f761fb0fdc3e3a591c990cdabf5f04",
     "e2ec4ab64e82bbd8c0fde5969f24d4707bba91d2",
     "d29971ef4b641fcd29ad90f2e38bb19f65e1d88b",
-    "576529383e34a0f1203403f4d15622fdb58ff442"
+    "576529383e34a0f1203403f4d15622fdb58ff442",
+    "a8103383ed1c02044972470d3eac3bfc1671d315",
+    "0d5a4e6ba28ebf072f6e75dc15f57634b7449848"
    ],
    "pr_heads": {
     "10000": "7affce90645d92713224c6d4a9ec8bec08a924c2",
@@ -504,7 +506,7 @@
     "10345": "4400fbe5413b94ef1da3ec989a92821a286034a2",
     "10349": "0079e8019a5a06438e2680eaafe4b0d1f40b86c3",
     "10353": "69190e96b5675efd192e1abdbe274b3c54a8a88b",
-    "10356": "11ffb102b8851d508fbfb06ce5b3233f2f823708",
+    "10356": "5b280f5c84c6fec408c18d49ac682e3b7f6d9660",
     "10357": "d4ce6bb91c4874ad8590e27961b4bf83ea37a6f6",
     "10359": "fb6dfefbee5166cd3d7a8591f91b2ebdf5250846",
     "10361": "ff3b2ed14863af003f0ec6d4fbbb86eddaefd0a5",
@@ -528,6 +530,7 @@
     "10391": "d29971ef4b641fcd29ad90f2e38bb19f65e1d88b",
     "10392": "26f70a289c88f51f8d12c5250d4e597348f66e75",
     "10393": "6d296c4387a578923728c2548ac4b73e0966e6ce",
+    "10396": "c8802d03b75e26b654e84231d31b5d0f92404b53",
     "9293": "8454f5786ad0aae94dbb407da1b0c88e2e56a8ee",
     "9463": "36a498df61b27be56501239ab01de0c27d2c534c",
     "9757": "c62ba33766338d6b896c836ffc39e228ef601228",
