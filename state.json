@@ -1,7 +1,7 @@
 {
  "etags": {
-  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"388773c11a954a612b365668fdf56b6d74b8fc94d1848e7cad17c1531106d62c\"",
-  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"27e2cf15e3167d4705f17272a5345127e5f0873eea728b537afc5862bcaf71d5\""
+  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"3c468ca50c36228bc975b11658211b812008a532d2eee85ccd76e16c3381db41\"",
+  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"37e27d94cb3a081d76887285befb791a2ac4c397f8dd8865cdcda1e45a56cfa4\""
  },
  "repos": {
   "BitGo/BitGoJS": {
@@ -413,7 +413,9 @@
     "c96db5f6523eb74b380f9946e0dbee6e2722d447",
     "1c966e5306cc9ec79718e35f9601fb5ecb3f0810",
     "fb4d667c36b65bcc998b88e068037f1cfbef5437",
-    "b18240cfbc2c0292ac02d8d311c7279356cd6ac0"
+    "b18240cfbc2c0292ac02d8d311c7279356cd6ac0",
+    "77054c4da4c6052ec336a551227d7aa91ea68823",
+    "da59dfdf1aae2b8e603522300ed672e90de57677"
    ],
    "pr_heads": {
     "10000": "7affce90645d92713224c6d4a9ec8bec08a924c2",
@@ -593,12 +595,14 @@
     "10411": "75af2410e58cec7087774d4c5c21d0fe10d03009",
     "10412": "f5d304630f916d4f2e945084c96c28370b0865d7",
     "10413": "413f79d6226d16d3d7d251ccbc7d1f1a66ccbe1f",
-    "10415": "be56a2c98af6cf0309bffa74e35a03aba1a92747",
+    "10415": "42d10298bd41a95c19eea8cdd59e3ff16af8ff7c",
     "10416": "a864c529b470cc41138a0663e3294ebab753b134",
     "10417": "294c58bf3b2b72d862f36d1e4298060298195ca2",
     "10419": "e4aebf52f3d747f018ae00643e4e9530d7d49925",
     "10420": "134e7a4fcccd0b2cfe5cb3b28aa91957866a5a7d",
     "10421": "bae18da2d5ed1801d33f4e6000ec8abd2a432675",
+    "10424": "74d858c020f6cd09ad96eba114e202b0e6cd1dea",
+    "10425": "6bb8f9e6ed1e29898e9789f11d577551d28ba9af",
     "9293": "8454f5786ad0aae94dbb407da1b0c88e2e56a8ee",
     "9463": "36a498df61b27be56501239ab01de0c27d2c534c",
     "9757": "c62ba33766338d6b896c836ffc39e228ef601228",
@@ -1107,6 +1111,10 @@
     "eth:cfcusdt": {
      "first_seen": "2026-11-20T12:42:23+00:00",
      "url": "https://github.com/BitGo/BitGoJS/pull/10212"
+    },
+    "eth:clear": {
+     "first_seen": "2026-12-24T11:05:45+00:00",
+     "url": "https://github.com/BitGo/BitGoJS/pull/10415"
     },
     "eth:cndxt": {
      "first_seen": "2026-11-15T12:52:20+00:00",
