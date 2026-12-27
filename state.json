@@ -1,7 +1,7 @@
 {
  "etags": {
-  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"428032e6658742636cf115b80af2a04f87f1cae0af563cb72ff8f58055202e4f\"",
-  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"d402c66efb60041f26a0180a4d79949f8da3f0d06e62f87d06f3140bf99d453c\""
+  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"06eb6a3c4061fd08c47f155791556aafd1b71f9d1226bc9a704a9678d60a06ab\"",
+  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"4025b2f4d3183a0e318f23e3a8a7ce6ab7694f23d545993d54a47f2902ab47a8\""
  },
  "repos": {
   "BitGo/BitGoJS": {
