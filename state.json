@@ -1,7 +1,7 @@
 {
  "etags": {
-  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"226110069453a2234a12410fb54ffe942c35d426371b8234ba15b1b9f174eb1a\"",
-  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"01bd4155ce70c170db557ae3bc7db183bd5933859581d038d282dc39b77155a6\""
+  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"c05edb3a034c4d935a9933844cae6d883a5d812f083c48599abb33cedfacecd2\"",
+  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"9f48f8b552f88d0843013274fdb7404325e4a7afff134476d612b67139d7e2f7\""
  },
  "repos": {
   "BitGo/BitGoJS": {
@@ -432,7 +432,13 @@
     "15813d7dc5991aae5d25f9b57729edf8a33bfe8e",
     "6af0bb86dce997957b7d43ec4c83840193cdbcd6",
     "887d7d62b7ecafacdfb1c068ff11503a29d75b94",
-    "21235cf92e84ed016fa7a8e9628819d37b6a7970"
+    "21235cf92e84ed016fa7a8e9628819d37b6a7970",
+    "93d7ed107c0f945be975ab03bbe7a8b7802e843d",
+    "9ae7ca9bb2e9915945b5f00d1aafbcbe23ee5ea1",
+    "82a9d8dcbf9a0dbd1b4c5f916a7bd1924f295e9e",
+    "884505e1552251ee797dd17bfcbaeac45d1e93fb",
+    "2ad40cce48bc59156006e7b270d10a31dc79ce34",
+    "f5e01b7d30d4fd832fb237e3805bfc6ae9b4ef0b"
    ],
    "pr_heads": {
     "10000": "7affce90645d92713224c6d4a9ec8bec08a924c2",
@@ -612,7 +618,7 @@
     "10411": "75af2410e58cec7087774d4c5c21d0fe10d03009",
     "10412": "f5d304630f916d4f2e945084c96c28370b0865d7",
     "10413": "413f79d6226d16d3d7d251ccbc7d1f1a66ccbe1f",
-    "10415": "ada0b0125878b7ee9a6736b842cc52d3cccf4e6f",
+    "10415": "32f83ca087cba3b25d523f07ce202f937e4c9e8a",
     "10416": "a864c529b470cc41138a0663e3294ebab753b134",
     "10417": "294c58bf3b2b72d862f36d1e4298060298195ca2",
     "10419": "e4aebf52f3d747f018ae00643e4e9530d7d49925",
@@ -633,7 +639,7 @@
     "10440": "9ae7ca9bb2e9915945b5f00d1aafbcbe23ee5ea1",
     "10441": "2889ec1824bb3e3edd49c648ed5c43c0202111d7",
     "10444": "82a9d8dcbf9a0dbd1b4c5f916a7bd1924f295e9e",
-    "10445": "abe932d38f4bd7e6bfb86557b262a2597740710d",
+    "10445": "034c2fae3790e52ccaa9f700a510374c7250d84f",
     "10446": "b0edd674e91469e8ad19fc53810459d707502cd9",
     "10447": "df85e9cbafc6bb3a8b816adeb7ca3a7747688639",
     "9293": "8454f5786ad0aae94dbb407da1b0c88e2e56a8ee",
