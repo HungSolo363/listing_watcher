@@ -1,7 +1,7 @@
 {
  "etags": {
-  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"c29775c0e858251606255ab387f747a8bb6b89daf3f8029f4f70376878fa9a27\"",
-  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"85622f246dffeabc53d0076d509ca5eb1120a30fc2047b990d1940f9148a4b69\""
+  "https://api.github.com/repos/BitGo/BitGoJS/commits?per_page=20": "\"274be9f54ba5eac5f02740a982441c41caff1cf8daa804ec147e16a682b706d9\"",
+  "https://api.github.com/repos/BitGo/BitGoJS/pulls?state=open&sort=updated&direction=desc&per_page=50": "\"e15fae14933f29e86819cc9f7ff5c3ab3cfa7ba1a95e9cd29d6e6ca10c561716\""
  },
  "repos": {
   "BitGo/BitGoJS": {
@@ -648,6 +648,7 @@
     "10450": "978fcb634fbf5b3986cea06dd684c28483cc2059",
     "10451": "a25d23f6823490c1f852c8407c91f587bb575729",
     "10452": "4337b01876d4075f6240006a30f752b3f4e0ac1a",
+    "10454": "0b6464d53fe049e83ff56893507ddf53af37f0d0",
     "9293": "8454f5786ad0aae94dbb407da1b0c88e2e56a8ee",
     "9463": "36a498df61b27be56501239ab01de0c27d2c534c",
     "9757": "c62ba33766338d6b896c836ffc39e228ef601228",
